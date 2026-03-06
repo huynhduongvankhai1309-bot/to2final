@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Truyền thông về Tổ 2</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #eef2f3, #d9e4f5);
+        }
+
+        header {
+            background: linear-gradient(45deg, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .banner-chinh {
+            position: relative;
+            margin: 20px;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .banner-chinh img {
+            width: 100%;
+            height: 50vw;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        .chu-tren-banner {
+            position: absolute;
+            bottom: 40px;
+            left: 40px;
+            color: white;
+            background: rgba(0,0,0,0.4);
+            padding: 20px 30px;
+            border-radius: 20px;
+        }
+
+        .khoi-noi-dung {
+            padding: 20px;
+            margin: 20px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border-left: 8px solid #6a11cb;
+            transition: 0.3s;
+        }
+
+        .khoi-noi-dung:hover {
+            transform: translateY(-5px);
+        }
+
+        .khoi-noi-dung h2 {
+            color: #6a11cb;
+        }
+
+        /* ===== ẢNH MINH HỌA ===== */
+        .anh-minh-hoa {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .anh-minh-hoa img {
+            width: 80%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+            transition: 0.3s;
+        }
+
+        .anh-minh-hoa img:hover {
+            transform: scale(1.05);
+        }
+
+        .anh-minh-hoa figcaption {
+            margin-top: 8px;
+            font-style: italic;
+            color: #555;
+        }
+
+        .danh-sach {
+            list-style: none;
+            padding: 0;
+        }
+
+        .danh-sach li {
+            padding: 8px;
+            margin: 5px 0;
+            background: #f1f2f6;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .danh-sach li:hover {
+            background: #dfe6fd;
+        }
+
+        footer {
+            text-align: center;
+            background: linear-gradient(45deg, #2575fc, #6a11cb);
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>TỔ 2 - TAM TAI HỘI TỤ</h1>
+    <p>
+        Slogan:<br>
+        <strong>꧁༺ đại bàng cô đơn ༻꧂</strong><br>
+        <strong>ミ★ sói cô độc ★彡</strong>
+    </p>
+</header>
+
+<section class="banner-chinh">
+    <img src="https://scontent.fhan5-5.fna.fbcdn.net/v/t39.30808-6/600247135_122194326620571435_5574306360322926744_n.jpg?stp=cp6_dst-jpg_s960x960_tt6&_nc_cat=101&ccb=1-7&_nc_sid=2a1932&_nc_eui2=AeFzRZxzgSP4CWjOTBOKV1vxYLYl3iZc65ZgtiXeJlzrlouNFnFfOuGOfC5cZx-opV20lD_8uw_SRK3dpENL82mg&_nc_ohc=juR4xBhVcNcQ7kNvwG9KJd2&_nc_oc=AdnYibOicrWodqv6oNkIb9samabTfmQrNB0MeNM97lFkA6g1H-jqIEn0qBGIpyXYQPJhlSEaA_TWqO8Y7WJ40-Vu&_nc_zt=23&_nc_ht=scontent.fhan5-5.fna&_nc_gid=7eXCdTKRL1gued7xLDferQ&_nc_ss=8&oh=00_Aft67lZT6W7leLn94-c6Y2ulQGJn3tLfPBs-F41MsGYnrA&oe=69A9CD00" alt="Banner Tổ 2">
+    <div class="chu-tren-banner">
+        <h2>TO2-Tamtaihoitu</h2>
+    </div>
+</section>
+
+<section class="khoi-noi-dung">
+    <h2>Giới thiệu về tổ</h2>
+
+    <p>
+        Tổ 2 là tập thể gồm 11 thành viên với tinh thần đoàn kết, trách nhiệm và chủ động trong học tập cũng như các hoạt động chung. Mỗi thành viên đều phát huy năng lực cá nhân, phối hợp hiệu quả trong quá trình làm việc nhóm nhằm hoàn thành tốt các nhiệm vụ được giao.
+
+Với phương châm hợp tác – sáng tạo – phát triển, Tổ 2 luôn hướng đến việc xây dựng môi trường học tập tích cực, hỗ trợ lẫn nhau và không ngừng nâng cao chất lượng hoạt động tập thể. Sự đồng lòng và tinh thần làm việc nghiêm túc chính là nền tảng giúp Tổ 2 đạt được những kết quả tốt trong học tập và các hoạt động của lớp.
+
+    </p>
+
+    <figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-6.fna.fbcdn.net/v/t39.30808-6/645613986_122206540706571435_758310806236235769_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeH9Hfdf0aRDlF1w_KyYCok8-FjMJqQ9r6j4WMwmpD2vqGF6CGGu4_osITeW52HMSWL86RbrkZAe9dWB5SxyX0vK&_nc_ohc=z1tw0yDayhEQ7kNvwHcrb23&_nc_oc=AdlwmP7IDReqx5nWXmj-ZypXF_UxnBRR_4kbD434SkNMC-qPIfLNAaQL6eKdpZnxvXqMz15zxUgWbYnqsdhxpmon&_nc_zt=23&_nc_ht=scontent.fsgn5-6.fna&_nc_gid=QMWmXySsSYIGaX0neSxCvA&_nc_ss=8&oh=00_AfwZZ4L-p3kt7zVfMzmeGY8hi0OQVmi6Gm8D9nM7jf06UQ&oe=69B09DC4" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 không hẹn mà gặp</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-7.fna.fbcdn.net/v/t39.30808-6/645390671_122206540718571435_2829522302866724759_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHFR791AV5yEyA5ctAEGSwvdKJ378J3jhx0onfvwneOHJOlYOttKnJwZCjbaLNDGfqptkI_SRYvKs6x5TpnfqXa&_nc_ohc=_FSOTLmDxXEQ7kNvwHcToRs&_nc_oc=AdmGCcpQP1aZ_erjBb78vW-iDQ1DXkkWgNSzomiRkRe0lOXvJcltYruuH5IwJ2JVgFNs9zYI-v9OUbr7_AA-YJ7M&_nc_zt=23&_nc_ht=scontent.fsgn5-7.fna&_nc_gid=mpp5tLl3rGPvVrPdQwTeqw&_nc_ss=8&oh=00_AfzFvJzQFlHvL9MYjS7cAvZ7gKqIKXw_UxYmFS2rJsbBdw&oe=69B0AA4C" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Làm poster hoá học (lớp 10)</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-6.fna.fbcdn.net/v/t39.30808-6/648224820_122206541168571435_2329943903067748326_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGKtadgijRjqtS4SxIwg7ECKqIAQ810FjIqogBDzXQWMmhjEFEo5zznU_PpHnkafr6DqH4JHHatL9ucIaLYV3kr&_nc_ohc=tqezXf3K7_AQ7kNvwFbLMwe&_nc_oc=AdnaCJRCV6WAnUbTDkV7f291KKgUBVrX2nphooXWTqj26zXKXrmfAaxgFOuf_q-rNylImcikEgkOF52QpAeTJ__n&_nc_zt=23&_nc_ht=scontent.fsgn5-6.fna&_nc_gid=uG4LPBcMta5j7si9RrBFHw&_nc_ss=8&oh=00_AfwkmOT8rgX5yVVEJXQcZhpQtaOeAmBRbuyboce8Fvs1rQ&oe=69B0C08D" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Thi đua 20/11 của 12C4 (lớp 11)</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-7.fna.fbcdn.net/v/t39.30808-6/648139507_122206540772571435_5183929954766929171_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEYB3NzBQAL0KZ74G9TVtPrSlxx_eOhSqNKXHH946FKo0s5j18sRbayCouY7mNGTZClukX6w-mxhDko3ivMBGZk&_nc_ohc=7IefXSbk1HIQ7kNvwF0gRE_&_nc_oc=Adn1reBQb1F6Do5cBQT1A3PCLO4FPYAXB_SLixFMERa_L-US9_Oqcckh5Ffw6rixP550o6XFMwAXVMaiE1mfcBtG&_nc_zt=23&_nc_ht=scontent.fsgn5-7.fna&_nc_gid=xSevtooBqixCPytdNBakPw&_nc_ss=8&oh=00_Afy9eRP9dcWxm-Ns7CRgXLTObtb0YHH5uNrjj_jam3QpjA&oe=69B0B87C" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Sẵn sàng bóc quà</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-7.fna.fbcdn.net/v/t39.30808-6/647551531_122206540982571435_5854791915931552092_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEfSMC_u7ZYDnRr6X3I8i6ca0240q2zxxdrTbjSrbPHFytEKZy3lJuB4vVh0fF6KTvxN0dkLngA0n5S94Tuipp6&_nc_ohc=fq27oFwzaz0Q7kNvwG7OVmW&_nc_oc=AdnIAJjAOTi6iTvB3_jPVWqdg5z2VwqgkXUuWYGMVq9YzBLSvUuxXxiU7qeqEecaFfnvephvyHc8EePuda3bVSqg&_nc_zt=23&_nc_ht=scontent.fsgn5-7.fna&_nc_gid=eEbFlCo9PGljYMdqdSzWyg&_nc_ss=8&oh=00_AfyRP4BxF7fmyvqroSDvp6nqbz_fOL6pZkLmLBZJ8Fw8eA&oe=69B0BFB5" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 26/03/2025</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-7.fna.fbcdn.net/v/t39.30808-6/647579292_122206541054571435_6285984444927443524_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHuTUlwtL9QGVz5Rdyj0kNrxoB4MajIMWvGgHgxqMgxa8LrHpMm5Z5Xk_8eKLI-sgeKPy3YyKzx5vDlWHGYwib2&_nc_ohc=V-89Yc9jxWMQ7kNvwEcjp3R&_nc_oc=AdnBp7Q8kfxZ0NHY0D-QEyA88jPjc-eihMM-BJxwp92QcIIAf1mr-H0kzBc8qNjxO9krRbRZBc-9PaR1f_Jp5Xc8&_nc_zt=23&_nc_ht=scontent.fsgn5-7.fna&_nc_gid=ih24W50zY73vx7YpkZdshg&_nc_ss=8&oh=00_AfygswCOttKEH9GPWYg3BhUoZSA4F2AlIOZHgfjDRg5o1A&oe=69B0CD06" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Giữ lại một góc thanh xuân bằng tà áo trắng và tấm giấy khen cùng tổ 2 năm 17 tuổi.</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-13.fna.fbcdn.net/v/t39.30808-6/647343902_122206541336571435_8448063687475727623_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEXK_qdQabFIs2MMJGUWrrDLn5yesP7LH4ufnJ6w_ssfrbDxmXyB7CnI85SIk0dx3F7E1VnSZZzt6UBzHJDb-_J&_nc_ohc=2n3pTUt7wBUQ7kNvwH9rix1&_nc_oc=AdlHsowZ_dFymNDmbx29Cbb8g1H6D5xhNbZKB4mzGp-b-uqYzreAkwnU8P3IQV8-4a3APnCrO55LcEClafjttlKv&_nc_zt=23&_nc_ht=scontent.fsgn5-13.fna&_nc_gid=D9sGRwCp_O1QH-wW9WHETg&_nc_ss=8&oh=00_AfwUj6PQyCLEatSH1NPlT8RHRcwTZx2QPMPFYqw7D56alg&oe=69B09CFF" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Liên hoan cuối lớp 11 – lưu giữ những khoảnh khắc đáng nhớ.</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-13.fna.fbcdn.net/v/t39.30808-6/648170101_122206541006571435_8295394833798482826_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeElJzunhpamuJdWV3j_hj42tjo_RjxMcYW2Oj9GPExxheptEfYKoCH9ltmWLS7ZwppTis8mEUG-7HIMbTul5z-e&_nc_ohc=7VdjKYcz9vIQ7kNvwFZb3s_&_nc_oc=AdlMu9mGgFTbbS37OxI8qTddmc-kCOE72fnNVwjbVrVwchNBi1OC65_wR2EMz2VRI_Um23pgNOutlq7dOyjvjsbZ&_nc_zt=23&_nc_ht=scontent.fsgn5-13.fna&_nc_gid=GFPelXVGKfohcXhaUnFqRw&_nc_ss=8&oh=00_AfwuwkhImHqFDT3m3LnpBsrTf-yo26mwmfK0YaU9tyiHig&oe=69B0B80F" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Hoạt động “Về Nguồn”</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-13.fna.fbcdn.net/v/t39.30808-6/645332086_122206541102571435_5109025919099147994_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGjjp4f2cBU61x4JZ1OOCc_F5b3zV1H1lQXlvfNXUfWVEH-UNciATi96drxGCCAAmW9u8EuG8fjyWaT6t4ncC4G&_nc_ohc=iKPOPRxAHVIQ7kNvwH5ktK1&_nc_oc=Adm3mLWxU9jwpkChZVfjrjhq5Q0HJVLoIAVUA8ySsmUEnVgDF3p1vWcOxbDtFWtrhG5416ulkmcnP0ca1JuMOZBh&_nc_zt=23&_nc_ht=scontent.fsgn5-13.fna&_nc_gid=7QrZ5cbhXw9QYlZcQ2lPtw&_nc_ss=8&oh=00_Afyycmg1XrsOjuQrIMcJWi9wlqSYEKQUR4dwF4nnmww24w&oe=69B0CBF1" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Sinh nhật thành viên Tổ 2: một bữa ăn nhỏ, một niềm vui to.</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-6.fna.fbcdn.net/v/t39.30808-6/648278189_122206540964571435_898855165815171374_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeF9a1HsSTe5zdBBHPwNtUMrzionwisYwmPOKifCKxjCY_uXQP81K1C_2U34Fkb0DxcXpqgbd_TthB0fVL7Ouchi&_nc_ohc=nsIT9oFT9tUQ7kNvwG5N-E5&_nc_oc=AdlED-4eggwYaM9-8pRRwMkr8RWjFTqLJzsGJ_ovYsm83uNnccn8fJArzPN7sc6h8nu-R6aoM_-z_siTuVsTTQJ6&_nc_zt=23&_nc_ht=scontent.fsgn5-6.fna&_nc_gid=nHGnKAntnSQULOoDlSZ_YQ&_nc_ss=8&oh=00_AfzVGExfLvusBmMZVOB7nrYxVa54Glq9wT4r6oTgjJPRTA&oe=69B0A8CB" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Tổ 2 tất niên cuối năm 2025💗.</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-7.fna.fbcdn.net/v/t39.30808-6/647552731_122206540844571435_460464255272128038_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGR-bDOORGRVTqcHFMY0t4Ew6qvXa9V_ILDqq9dr1X8gqzQKy8r5N5Qk3y80eV9g26kFB2X1df1CyG68VO4_jv_&_nc_ohc=WkHKABgUkz4Q7kNvwHSUV08&_nc_oc=AdmulX86G8ehEZLx_R-Ensm_aVAyJ2n_CmJ4uEAgJBrTpvCJT_nJ15hbeiAkMlp-eLJpxjvKIaBhBJxCCZGbs4Sc&_nc_zt=23&_nc_ht=scontent.fsgn5-7.fna&_nc_gid=1FmQJvE7i-SPVNebhGaKvw&_nc_ss=8&oh=00_AfwK4q73NzEq2CmDLCb5Xa0skAKeH3UvegMYC9CsERtoHw&oe=69B0C76B" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Vào bếp cùng mình nha.</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-13.fna.fbcdn.net/v/t39.30808-6/647593762_122206540748571435_6433059265127859879_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFMiK9zlvbTTmCYJ0CMJz0eYWp_dCAg3TBhan90ICDdMG8B_asXXYMsY752W4YbmCWhBIzH6Xb85xo0xPgz2Ura&_nc_ohc=3hrlEajijSYQ7kNvwHdmNon&_nc_oc=AdlPguCxTf42ZH7Cfj9QYGfuBOfoyKPGcg1r9kC7CHL4IXeF3Tq7end_kMqtA3yqw1emMncLXBVTp4b8UpN6qXOF&_nc_zt=23&_nc_ht=scontent.fsgn5-13.fna&_nc_gid=kAVPJqafLPtI_DZn-moRTA&_nc_ss=8&oh=00_AfxLr9toG8kzK0pjUD0PjlP_5uvKLZ2STGre8EXGFPV1Ow&oe=69B0A47A" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Tết của Tổ 2 – áo trắng, lì xì đỏ và nụ cười rạng rỡ. 🌸</figcaption>
+    </figure>
+	<figure class="anh-minh-hoa">
+        <img src="https://scontent.fsgn5-13.fna.fbcdn.net/v/t39.30808-6/647485019_122206541132571435_4953026652857367182_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEAmIOSRU9UPYO5ooPyxYVj4U-waBH5W4vhT7BoEflbi3ZAXS8JwtjQJ-gtm30MhVtpw_zLhjr2PkHaOlH52X2Q&_nc_ohc=qtB7oETMrbsQ7kNvwG-q2O_&_nc_oc=AdnOAIo1UQWr6HXov6aVnNegQTRurXiZxpTufOAWEMSgQ5SB7QTT9jTC2OkWVSFPyvNxeOVY4FxzxrqMzfzKWN4Y&_nc_zt=23&_nc_ht=scontent.fsgn5-13.fna&_nc_gid=KfQKrFDg-Xu4wM_EqYh5lQ&_nc_ss=8&oh=00_Afxk7fwel9PZBJ9cRNVZ7QJxuAbjLPKaGATkl-e6ylf2-g&oe=69B0AEBD" alt="Hoạt động của Tổ 2">
+        <figcaption>📸 Kỉ yếu </figcaption>
+    </figure>
+</section>
+
+<section class="khoi-noi-dung">
+    <h2>Thành viên và phân công nhiệm vụ</h2>
+    <ul class="danh-sach">
+        <li>👑 Lê Hồng Diễm – Nhóm trưởng</li>
+        <li>✏️ Trương Thị Trâm Anh – Thiết kế nội dung</li>
+        <li>🔎 Trần Nhật Trí – Tìm kiếm thông tin</li>
+        <li>🎨 Lê Vũ Thảo Nguyên – Thiết kế hình ảnh</li>
+        <li>🎨 Ngô Thùy Trâm – Thiết kế hình ảnh</li>
+        <li>🎨 Trần Bùi Minh Hằng – Thiết kế hình ảnh</li>
+        <li>🎨 Nguyễn Ngọc Thanh Ngân – Thiết kế hình ảnh</li>
+        <li>🎨 Huỳnh Minh Khánh – Thiết kế hình ảnh</li>
+        <li>🎨 Lương Ngọc Tường Vy – Thiết kế hình ảnh</li>
+        <li>🎨 Nguyễn Thị Minh Châu – Thiết kế hình ảnh</li>
+        <li>💻 Huỳnh Dương Văn Khải – Lập trình website</li>
+    </ul>
+</section>
+
+<footer>
+    © 2026 - Website của Tổ 2, Cảm ơn thầy đã xem nha <3.
+</footer>
+
+</body>
+</html>
